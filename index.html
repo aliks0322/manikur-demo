@@ -275,6 +275,8 @@
   .zoom::backdrop { background: rgb(43 41 46 / .62); }
   .zoom img { max-width: min(92vw, 40rem); max-height: 88svh; width: auto; height: auto; border-radius: var(--v-radius); box-shadow: var(--v-e2); background: var(--v-surface); cursor: zoom-out; }
   .zoom__close { position: fixed; top: max(var(--v-4), env(safe-area-inset-top)); right: var(--v-gutter); width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--v-surface); color: var(--v-ink); box-shadow: var(--v-e1); font-size: 1.4rem; line-height: 1; display: grid; place-items: center; }
+  .foot__policy { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; transition: color .16s ease; }
+  .foot__policy:hover, .foot__policy:focus-visible { color: var(--v-accent); }
 </style>
 </head>
 <body>
@@ -508,6 +510,7 @@
           <footer class="foot">
             <span>{{компания}} · {{город}}</span>
             <span>Маникюр, педикюр, покрытие, укрепление, наращивание, дизайн</span>
+            <a class="foot__policy" href="policy.html">Политика обработки персональных данных</a>
           </footer>
         </div>
       </div>
